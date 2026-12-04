@@ -1,0 +1,104 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Courgette&display=swap');
+
+/* Regla 1: Selector universal */
+* {
+  font-family: "Courgette", cursive;
+  font-weight: 400;
+  font-style: normal;
+}
+
+
+/* Regla 2: Body */
+body {
+    margin: 0;
+    padding: 0 20%;
+}
+
+/* Regla 3: H1 */
+h1 {
+    text-decoration: underline;
+    color: darkcyan;
+    text-align: center;
+}
+
+/* Regla 4: Clase selector */
+.selector {
+    color: lightcyan;
+}
+
+/* Regla 5: Clase selectors */
+.selectors {
+    padding: 5%;
+    border: solid darkcyan 1px;
+    border-radius: 5px;
+}
+
+/* Regla 6: ID universal */
+#universal {
+    color: lightgoldenrodyellow;
+}
+
+/* Regla 7: H2 con clase selector y H2 con ID universal */
+h2.selector,
+h2#universal {
+    background-color: darkcyan;
+    padding: 1%;
+    border-radius: 5px;
+}
+
+/* Regla 8: Span */
+span {
+    font-weight: 900;
+    background-color: black;
+    color: white;
+}
+
+/* Regla 9: Enlaces hijos directos de li */
+li > a {
+    text-decoration: none;
+}
+
+/* Regla 10: H3 */
+h3 {
+    background-color: rgba(0, 139, 139, 0.529);
+    padding: 0.5px;
+    border-radius: 5px;
+}
+
+/* Regla 11: Div descendientes de gallery */
+#gallery div {
+    width: 100%;
+}
+
+/* Regla 12: Imágenes */
+img {
+    width: 100%;
+    border: solid darkcyan 1px;
+    border-radius: 5px;
+}
+/* CSS Para la tabla */
+.tabla-selectores {
+    width: 100%;
+    border-collapse: collapse;
+    border: 1px solid lightgray;
+}
+
+.tabla-selectores th {
+    text-align: left;
+    padding: 12px;
+    background-color: white;
+}
+
+.tabla-selectores td {
+    padding: 12px;
+    border-bottom: 1px solid lightgray;
+}
+
+.tabla-selectores tr:nth-child(even) {
+    background-color: #e6e6e6;
+}
+
+.tabla-selectores tr:nth-child(odd) {
+    background-color: white;
+}
